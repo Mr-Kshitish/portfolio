@@ -1,5 +1,6 @@
 import React from 'react';
 import { Code, Palette, Server, Smartphone } from 'lucide-react';
+import profilePic from '../assets/profile.jpg';
 
 const About = () => {
     const skills = [
@@ -43,7 +44,7 @@ const About = () => {
                             <div className="w-48 h-48 bg-gradient-to-r from-blue-500 to-teal-400 rounded-full flex items-center justify-center shadow-2xl">
   <img
     className="w-48 h-48 rounded-full object-cover"
-    src="https://media.licdn.com/dms/image/v2/D5603AQFXWex3ynbaXA/profile-displayphoto-shrink_100_100/B56ZQCZJ4VGQAU-/0/1735206937714?e=1758153600&v=beta&t=XsW2ULUg-8BiS_fT1am7DJVuL92bSxFMdv2i_sBjzBw"
+    src={profilePic}
     alt="photo"
   />
   

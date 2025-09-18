@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react';
+import profilePic from '../assets/profile.jpg';
 
 const Hero = () => {
   return (
@@ -13,7 +14,7 @@ const Hero = () => {
          <div className="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-r from-blue-500 to-teal-400 flex items-center justify-center shadow-2xl">
   <img
     className="w-32 h-32 rounded-full object-cover"
-    src="https://media.licdn.com/dms/image/v2/D5603AQFXWex3ynbaXA/profile-displayphoto-shrink_100_100/B56ZQCZJ4VGQAU-/0/1735206937714?e=1758153600&v=beta&t=XsW2ULUg-8BiS_fT1am7DJVuL92bSxFMdv2i_sBjzBw"
+    src={profilePic}
     alt="photo"
   />
 </div>
